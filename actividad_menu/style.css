@@ -1,0 +1,82 @@
+/*Global*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.body{
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar{
+    width: 100%;
+    height: 100px;
+    /* estilos flex de posicionamiento*/
+    font-weight: bold;
+    justify-content: space-around;
+    display: flex;
+    flex-direction: row;
+    background-color: black;
+    color: white;
+    gap: 300px;
+    
+    
+}
+.navbar__logo{
+   
+    display: flex;
+    flex-direction: row; 
+    color: oklch(95% 0.052 163.051);
+    gap: 50px;
+    align-items: center;
+}
+
+.navbar__logo--imagen{
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+}
+
+.navbar__opciones{
+    display: flex;
+    flex-direction: row;
+    text-decoration: none;
+    color:  white;
+    align-items: center;
+    gap: 20px;
+
+    /*estilos de fuente*/
+    font-size: 18px;
+    font-weight: bold;
+    justify-content: space-between;
+}
+.navbar__opciones a{
+    text-decoration: none;
+    color: white;
+}
+
+
+.navbar__login{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    color:  white;
+    align-items: center;
+    gap: 20px;
+
+    /*estilos de fuente*/
+    font-size: 18px;
+    font-weight: bold;
+    justify-content: flex-end;
+}
+.navbar__login a{
+    text-decoration: none;
+    color: white;
+}
+.navbar__login--imagen{
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+}
+
